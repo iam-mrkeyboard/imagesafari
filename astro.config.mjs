@@ -8,5 +8,8 @@ export default defineConfig({
     service: {
       entrypoint: 'astro/assets/services/sharp'
     }
+  },
+  devToolbar: {
+    enabled: false
   }
 });
