@@ -1,0 +1,20 @@
+{
+  "exploreLinks": [
+    { "label": "Tanzania Safari Packages", "link": "/tanzania-safari" },
+    { "label": "National Parks", "link": "/" },
+    { "label": "Kilimanjaro Treks", "link": "/" },
+    { "label": "Zanzibar Safaris", "link": "/tanzania-safari-from-zanzibar" }
+  ],
+  "resourcesLinks": [
+    { "label": "Travel Guide", "link": "/" },
+    { "label": "Blog", "link": "/blog/categories/tanzania-safari" },
+    { "label": "FAQs", "link": "/" },
+    { "label": "Support", "link": "tel:+25562914252" }
+  ],
+  "companyLinks": [
+    { "label": "About Us", "link": "/" },
+    { "label": "Contacts", "link": "/" },
+    { "label": "Our Review", "link": "/" },
+    { "label": "Partners", "link": "/" }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "title": "Mount Kilimanjaro",
+      "image": "/images/kilimanjaro.jpg",
+      "description": "The tallest mountain in Africa and a symbol of triumph and endurance. Hike its slopes or admire its snow-capped summit from nearby coffee farms. Mount Kilimanjaro is one of the most iconic natural attractions.",
+      "buttonText": "More About Kilimanjaro",
+      "buttonLink": "#"
+    },
+    {
+      "title": "Serengeti National Park",
+      "image": "/images/serengeti.jpg",
+      "description": "Famed for the Great Migration, this endless savannah is home to lions, elephants, cheetahs, and millions of wildebeest. Serengeti National Park is often listed among the best places to visit in Tanzania.",
+      "buttonText": "More About Serengeti",
+      "buttonLink": "/serengeti-national-park"
+    },
+    {
+      "title": "Ngorongoro Crater",
+      "image": "/images/ngorongoro.jpg",
+      "description": "A UNESCO World Heritage Site and one of the best places in the world to see the Big Five in one day. The Ngorongoro Crater is a top highlight for anyone exploring Tanzania's nature and wildlife.",
+      "buttonText": "More About Ngorongoro",
+      "buttonLink": "#"
+    },
+    {
+      "title": "Zanzibar Island",
+      "image": "/images/zanzibar.jpg",
+      "description": "An Indian Ocean paradise with white-sand beaches, coral reefs, and Swahili charm. Zanzibar beaches offer the perfect blend of relaxation and adventure.",
+      "buttonText": "More About Zanzibar",
+      "buttonLink": "#"
+    },
+    {
+      "title": "Tarangire National Park",
+      "image": "/images/tarangire.jpg",
+      "description": "Known for its giant baobabs and massive elephant herds, Tarangire is a hidden gem in northern Tanzania. A quiet alternative for spotting Tanzania lakes and wildlife.",
+      "buttonText": "More About Tarangire",
+      "buttonLink": "#"
+    }
+  ]
+}

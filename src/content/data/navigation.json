@@ -1,0 +1,56 @@
+{
+  "menuItems": [
+    {
+      "label": "Home",
+      "link": "/",
+      "dropdown": []
+    },
+    {
+      "label": "Tanzania Safari from Zanzibar",
+      "link": "/tanzania-safari-from-zanzibar",
+      "dropdown": [
+        { "label": "2 Day Safari from Zanzibar", "link": "/2days-tanzania-safari-from-zanzibar" },
+        { "label": "3 Day Safari from zanzibar", "link": "/3-day-safari-from-zanzibar" },
+        { "label": "4 Day Safari from Zanzibar", "link": "/4-day-safari-from-zanzibar" },
+        { "label": "3-Day Serengeti Fly-In Safari", "link": "/3-day-serengeti-fly-in-safari" }
+      ]
+    },
+    {
+      "label": "Tanzania Safari",
+      "link": "/tanzania-safari",
+      "dropdown": [
+        { "label": "2 Day Tanzania Safari", "link": "/2-day-tanzania-safari" },
+        { "label": "3 Day Tanzania Safari", "link": "/3-day-tanzania-safari" },
+        { "label": "4 Day tanzania safari", "link": "/4-day-tanzania-safari" },
+        { "label": "5 Day tanzania Safari", "link": "/5-day-tanzania-safari" }
+      ]
+    },
+    {
+      "label": "Tanzania Luxury Safari",
+      "link": "/tanzania-luxury-safari",
+      "dropdown": [
+        { "label": "2 Day Tanzania Luxury Safari", "link": "/2-day-tanzania-luxury-safari" },
+        { "label": "3 Day Tanzania Luxury Safari", "link": "/3-day-tanzania-luxury-safari" },
+        { "label": "4 Day Tanzania Luxury Safari", "link": "/4-day-tanzania-luxury-safari" },
+        { "label": "5 Day Tanzania Luxury Safari", "link": "/5-day-tanzania-luxury-safari" },
+        { "label": "3 Day Serngeti Fly-in Luxury Safaris", "link": "/3-day-luxury-fly-in-safari" }
+      ]
+    },
+    {
+      "label": "Tanzania fly-in Safari",
+      "link": "/tanzania-fly-in-safari",
+      "dropdown": [
+        { "label": "3 Day fly-in and out safari", "link": "/3-day-fly-in-and-out-safari" },
+        { "label": "3-Day Fly-in Safari to Tarangire.", "link": "/3-day-fly-in-safari-to-tarangire" },
+        { "label": "4 Day Fly-in and Out Safaris Tours", "link": "/4-day-serengeti-fly-in-safari-from-zanzibar" },
+        { "label": "4 Day fly-in Drive Out", "link": "/4-day-fly-in-drive-out-safari" },
+        { "label": "5 Day fly-in Safari", "link": "/5-day-fly-in-safari-from-arusha-and-zanzibar" }
+      ]
+    },
+    {
+      "label": "Blog",
+      "link": "/blog",
+      "dropdown": []
+    }
+  ]
+}

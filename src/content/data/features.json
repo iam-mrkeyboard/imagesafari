@@ -1,0 +1,30 @@
+{
+  "heading": "Why Book with The Image of Tanzania Safari",
+  "items": [
+    {
+      "iconType": "dollar",
+      "title": "Locally Based, Expertly Guided",
+      "description": "We're proudly based in Tanzania — our home, our passion, and our playground. Every safari is designed with deep local knowledge and led by certified guides who know every track, trail, and wildlife movement."
+    },
+    {
+      "iconType": "checkmark",
+      "title": "Tailor-Made Safari Experiences",
+      "description": "No one-size-fits-all here. Whether you're dreaming of the Great Migration in the Serengeti, a romantic Zanzibar beach escape, or a Kilimanjaro climb — we craft your journey around your interests, style, and budget."
+    },
+    {
+      "iconType": "dollar",
+      "title": "Clear Pricing with No Hidden Fees",
+      "description": "With us, what you see is what you pay. Our safari packages include transport, park fees, accommodations, and meals — no surprises along the way."
+    },
+    {
+      "iconType": "lock",
+      "title": "Trusted, Safe & Responsible",
+      "description": "We prioritize your safety, comfort, and the wellbeing of our communities and ecosystems. As a responsible Tanzania safari operator, we support local conservation efforts and fair employment."
+    },
+    {
+      "iconType": "chat",
+      "title": "24/7 Personal Support",
+      "description": "From your first email to the final day of your trip, our team is here — responsive, reachable, and ready to help. We're not just planning a trip; we're your partner on the ground."
+    }
+  ]
+}
