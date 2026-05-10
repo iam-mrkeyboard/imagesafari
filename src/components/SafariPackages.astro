@@ -1,0 +1,112 @@
+---
+---
+
+<section class="section packages-section">
+  <div class="container">
+    <h2 class="section-title">Best Tanzania Safari Packages</h2>
+    <p class="section-subtitle">A Tanzania safari vacation is not just a trip — it's a once-in-a-lifetime journey into the heart of the wild.<br>
+    Imagine yourself on a Serengeti safari, witnessing herds of wildebeest cross golden plains and lions stalking silently in the grass. Or standing on the rim of the Ngorongoro Crater, surrounded by breathtaking views and rich wildlife. On a true African safari, you're not just a spectator — you become part of nature's timeless rhythm. It's raw, real, and deeply moving — the kind of holiday that leaves a lasting mark on your soul.</p>
+    
+    <div class="packages-grid">
+      <div class="package-card">
+        <div class="package-image">
+          <img src="/images/serengeti.jpg" alt="Tanzania Safari" loading="lazy" />
+        </div>
+        <div class="package-info">
+          <h3>Tanzania Safari Tours</h3>
+          <p class="package-price">Price starts from $ 500pp</p>
+          <a href="/tanzania-safari" class="btn">View More</a>
+        </div>
+      </div>
+      
+      <div class="package-card">
+        <div class="package-image">
+          <img src="/images/zanzibar.jpg" alt="Safari from Zanzibar" loading="lazy" />
+        </div>
+        <div class="package-info">
+          <h3>Safari from Zanzibar Tours</h3>
+          <p class="package-price">Price starts from $ 750pp</p>
+          <a href="/tanzania-safari-from-zanzibar" class="btn">View More</a>
+        </div>
+      </div>
+      
+      <div class="package-card">
+        <div class="package-image">
+          <img src="/images/ngorongoro.jpg" alt="Fly-in Safari" loading="lazy" />
+        </div>
+        <div class="package-info">
+          <h3>Tanzania Fly-in and Out Safari</h3>
+          <p class="package-price">Price starts from $ 500pp</p>
+          <a href="/tanzania-luxury-safari" class="btn">View More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .packages-section {
+    background-color: #f8f9fa;
+  }
+
+  .packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  .package-card {
+    background-color: var(--color-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .package-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .package-image {
+    height: 250px;
+    overflow: hidden;
+  }
+
+  .package-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .package-card:hover .package-image img {
+    transform: scale(1.05);
+  }
+
+  .package-info {
+    padding: 25px 20px;
+    text-align: center;
+  }
+
+  .package-info h3 {
+    font-size: 1.25rem;
+    color: var(--color-dark-green);
+    margin-bottom: 10px;
+    font-family: var(--font-ui);
+  }
+
+  .package-price {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 992px) {
+    .packages-grid {
+      grid-template-columns: 1fr;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+  }
+</style>
