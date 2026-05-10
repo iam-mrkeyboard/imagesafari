@@ -1,0 +1,128 @@
+---
+import heroData from '../content/data/hero.json';
+---
+
+<section class="hero">
+  <div class="hero-bg">
+    <img src={heroData.backgroundImage} alt="Tanzania Safari" />
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span class="title-line-1">{heroData.titleLine1}</span>
+      <span class="title-line-2">{heroData.titleLine2}</span>
+    </h1>
+    <p class="hero-subtitle" set:html={heroData.subtitle}></p>
+    <a href={heroData.ctaLink} class="btn">{heroData.ctaText}</a>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  .hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to bottom,
+      rgba(12, 68, 38, 0.6) 0%,
+      rgba(12, 68, 38, 0.4) 50%,
+      rgba(12, 68, 38, 0.7) 100%
+    );
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: var(--color-white);
+    max-width: 900px;
+    padding: 0 20px;
+  }
+  
+  .hero-title {
+    margin-bottom: 20px;
+  }
+  
+  .title-line-1 {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  
+  .title-line-2 {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 4rem;
+    font-weight: 700;
+    letter-spacing: 8px;
+    margin-top: 10px;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.125rem;
+    font-family: var(--font-ui);
+    margin-bottom: 40px;
+    line-height: 1.8;
+    opacity: 0.95;
+  }
+  
+  .hero .btn {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    padding: 16px 40px;
+    font-size: 15px;
+  }
+  
+  .hero .btn:hover {
+    background-color: transparent;
+    color: var(--color-primary);
+  }
+  
+  @media (max-width: 768px) {
+    .title-line-1 {
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+    
+    .title-line-2 {
+      font-size: 2.5rem;
+      letter-spacing: 4px;
+    }
+    
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+    
+    .hero {
+      min-height: 500px;
+    }
+  }
+</style>

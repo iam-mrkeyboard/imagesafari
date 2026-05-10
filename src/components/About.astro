@@ -1,0 +1,55 @@
+---
+import aboutData from '../content/data/about.json';
+---
+
+<section class="section about-section">
+  <div class="container">
+    <h2 class="section-title">{aboutData.heading}</h2>
+    <div class="about-content">
+      <div class="about-text" set:html={aboutData.content}></div>
+    </div>
+    <div class="about-cta">
+      <a href={aboutData.buttonLink} class="btn">{aboutData.buttonText}</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-section {
+    background-color: var(--color-white);
+  }
+  
+  .about-content {
+    max-width: 900px;
+    margin: 0 auto var(--spacing-lg);
+  }
+  
+  .about-text {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: #444;
+  }
+
+  .about-text a {
+    color: var(--color-primary);
+    text-decoration: underline;
+  }
+
+  .about-text a:hover {
+    color: var(--color-dark-green);
+  }
+  
+  .about-text p {
+    margin-bottom: 20px;
+  }
+  
+  .about-cta {
+    text-align: center;
+  }
+  
+  @media (max-width: 768px) {
+    .about-text {
+      font-size: 1rem;
+    }
+  }
+</style>
