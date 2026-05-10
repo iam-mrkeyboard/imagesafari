@@ -1,0 +1,101 @@
+---
+import destinationsData from '../content/data/destinations.json';
+---
+
+<section class="section destinations-section">
+  <div class="container">
+    <h2 class="section-title">Tanzania's Natural Wonders</h2>
+    <p class="section-subtitle">Tanzania is a land of iconic landmarks and diverse ecosystems. From Africa's highest peak to its deepest lakes, the country boasts an extraordinary variety of natural attractions. These landscapes are not only visually breathtaking but also rich in wildlife, geology, and cultural significance. Whether you're a nature enthusiast, photographer, hiker, or beach lover, Tanzania's natural beauty will leave you in awe. For travellers searching for nature in Tanzania or looking for where to go in Tanzania, these destinations are a must.</p>
+    <div class="destinations-grid">
+      {destinationsData.items.map((dest) => (
+        <div class="destination-card">
+          <div class="destination-image">
+            <img src={dest.image} alt={dest.title} loading="lazy" />
+          </div>
+          <div class="destination-info">
+            <h3>{dest.title}</h3>
+            <p class="destination-desc">{dest.description}</p>
+            <a href={dest.buttonLink} class="btn btn-outline">{dest.buttonText}</a>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .destinations-section {
+    background-color: var(--color-white);
+  }
+
+  .destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+
+  .destination-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .destination-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .destination-image {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+  }
+
+  .destination-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+
+  .destination-card:hover .destination-image img {
+    transform: scale(1.1);
+  }
+
+  .destination-info {
+    padding: 25px 20px;
+    text-align: center;
+  }
+
+  .destination-info h3 {
+    font-size: 1.25rem;
+    color: var(--color-dark-green);
+    margin-bottom: 10px;
+    font-family: var(--font-ui);
+  }
+
+  .destination-desc {
+    font-size: 0.875rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+
+  .destination-info .btn {
+    padding: 10px 24px;
+    font-size: 13px;
+  }
+
+  @media (max-width: 992px) {
+    .destinations-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 576px) {
+    .destinations-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
