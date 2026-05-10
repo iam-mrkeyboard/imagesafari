@@ -1,7 +1,4 @@
----
----
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -9,165 +6,141 @@
   <title>Image of Tanzania Safari - Admin</title>
 </head>
 <body>
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
-  <script>
-    CMS.init({
-      config: {
-        backend: {
-          name: 'git-gateway',
-          branch: 'main'
-        },
-        local_backend: true,
-        media_folder: 'public/images/uploads',
-        public_folder: '/images/uploads',
-        collections: [
-          {
-            name: 'site_settings',
-            label: 'Site Settings',
-            file: 'src/content/data/site.json',
-            editor: { preview: false },
-            fields: [
-              { label: 'Site Title', name: 'siteTitle', widget: 'string' },
-              { label: 'Tagline', name: 'tagline', widget: 'string' },
-              { label: 'Description', name: 'description', widget: 'text' },
-              { label: 'Email', name: 'email', widget: 'string' },
-              { label: 'Phone', name: 'phone', widget: 'string' },
-              { label: 'WhatsApp', name: 'whatsapp', widget: 'string' },
-              { label: 'Logo', name: 'logo', widget: 'image' },
-              { label: 'Hero Image', name: 'heroImage', widget: 'image' },
-              { label: 'Facebook', name: 'facebook', widget: 'string', required: false },
-              { label: 'Instagram', name: 'instagram', widget: 'string', required: false },
-              { label: 'YouTube', name: 'youtube', widget: 'string', required: false },
-              { label: 'TripAdvisor', name: 'tripadvisor', widget: 'string', required: false },
-              { label: 'Google Reviews URL', name: 'googleReviews', widget: 'string', required: false }
-            ]
-          },
-          {
-            name: 'navigation',
-            label: 'Navigation',
-            file: 'src/content/data/navigation.json',
-            editor: { preview: false },
-            fields: [
-              {
-                label: 'Menu Items',
-                name: 'menuItems',
-                widget: 'list',
-                fields: [
-                  { label: 'Label', name: 'label', widget: 'string' },
-                  { label: 'Link', name: 'link', widget: 'string', required: false },
-                  {
-                    label: 'Dropdown Items',
-                    name: 'dropdown',
+  <script is:inline>
+    window.CMS_MANUAL_INIT = true;
+
+    function initCMS() {
+      var check = setInterval(function() {
+        if (typeof CMS !== 'undefined') {
+          clearInterval(check);
+          CMS.init({
+            config: {
+              backend: { name: 'git-gateway', branch: 'main' },
+              local_backend: true,
+              media_folder: 'public/images/uploads',
+              public_folder: '/images/uploads',
+              collections: [
+                {
+                  name: 'site_settings',
+                  label: 'Site Settings',
+                  file: 'src/content/data/site.json',
+                  editor: { preview: false },
+                  fields: [
+                    { label: 'Site Title', name: 'siteTitle', widget: 'string' },
+                    { label: 'Tagline', name: 'tagline', widget: 'string' },
+                    { label: 'Description', name: 'description', widget: 'text' },
+                    { label: 'Email', name: 'email', widget: 'string' },
+                    { label: 'Phone', name: 'phone', widget: 'string' },
+                    { label: 'WhatsApp', name: 'whatsapp', widget: 'string' },
+                    { label: 'Logo', name: 'logo', widget: 'image' },
+                    { label: 'Hero Image', name: 'heroImage', widget: 'image' },
+                    { label: 'Facebook', name: 'facebook', widget: 'string', required: false },
+                    { label: 'Instagram', name: 'instagram', widget: 'string', required: false },
+                    { label: 'YouTube', name: 'youtube', widget: 'string', required: false },
+                    { label: 'TripAdvisor', name: 'tripadvisor', widget: 'string', required: false },
+                    { label: 'Google Reviews URL', name: 'googleReviews', widget: 'string', required: false }
+                  ]
+                },
+                {
+                  name: 'navigation',
+                  label: 'Navigation',
+                  file: 'src/content/data/navigation.json',
+                  editor: { preview: false },
+                  fields: [{
+                    label: 'Menu Items',
+                    name: 'menuItems',
                     widget: 'list',
-                    required: false,
                     fields: [
                       { label: 'Label', name: 'label', widget: 'string' },
-                      { label: 'Link', name: 'link', widget: 'string' }
+                      { label: 'Link', name: 'link', widget: 'string', required: false },
+                      { label: 'Dropdown Items', name: 'dropdown', widget: 'list', required: false, fields: [
+                        { label: 'Label', name: 'label', widget: 'string' },
+                        { label: 'Link', name: 'link', widget: 'string' }
+                      ]}
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            name: 'hero',
-            label: 'Hero Section',
-            file: 'src/content/data/hero.json',
-            fields: [
-              { label: 'Title Line 1', name: 'titleLine1', widget: 'string' },
-              { label: 'Title Line 2', name: 'titleLine2', widget: 'string' },
-              { label: 'Subtitle', name: 'subtitle', widget: 'text' },
-              { label: 'CTA Text', name: 'ctaText', widget: 'string' },
-              { label: 'CTA Link', name: 'ctaLink', widget: 'string' },
-              { label: 'Background Image', name: 'backgroundImage', widget: 'image' }
-            ]
-          },
-          {
-            name: 'about',
-            label: 'About Section',
-            file: 'src/content/data/about.json',
-            fields: [
-              { label: 'Heading', name: 'heading', widget: 'string' },
-              { label: 'Content', name: 'content', widget: 'markdown' },
-              { label: 'Button Text', name: 'buttonText', widget: 'string' },
-              { label: 'Button Link', name: 'buttonLink', widget: 'string' }
-            ]
-          },
-          {
-            name: 'features',
-            label: 'Features Section',
-            file: 'src/content/data/features.json',
-            fields: [
-              { label: 'Heading', name: 'heading', widget: 'string' },
-              {
-                label: 'Features',
-                name: 'items',
-                widget: 'list',
-                fields: [
-                  { label: 'Icon Type', name: 'iconType', widget: 'select', options: ['dollar', 'checkmark', 'lock', 'chat', 'support'] },
-                  { label: 'Title', name: 'title', widget: 'string' },
-                  { label: 'Description', name: 'description', widget: 'text' }
-                ]
-              }
-            ]
-          },
-          {
-            name: 'destinations',
-            label: 'Destinations',
-            file: 'src/content/data/destinations.json',
-            fields: [
-              {
-                label: 'Destination Cards',
-                name: 'items',
-                widget: 'list',
-                fields: [
-                  { label: 'Title', name: 'title', widget: 'string' },
-                  { label: 'Image', name: 'image', widget: 'image' },
-                  { label: 'Description', name: 'description', widget: 'text' },
-                  { label: 'Button Text', name: 'buttonText', widget: 'string' },
-                  { label: 'Button Link', name: 'buttonLink', widget: 'string' }
-                ]
-              }
-            ]
-          },
-          {
-            name: 'footer',
-            label: 'Footer',
-            file: 'src/content/data/footer.json',
-            editor: { preview: false },
-            fields: [
-              {
-                label: 'Explore Links',
-                name: 'exploreLinks',
-                widget: 'list',
-                fields: [
-                  { label: 'Label', name: 'label', widget: 'string' },
-                  { label: 'Link', name: 'link', widget: 'string' }
-                ]
-              },
-              {
-                label: 'Resources Links',
-                name: 'resourcesLinks',
-                widget: 'list',
-                fields: [
-                  { label: 'Label', name: 'label', widget: 'string' },
-                  { label: 'Link', name: 'link', widget: 'string' }
-                ]
-              },
-              {
-                label: 'Company Links',
-                name: 'companyLinks',
-                widget: 'list',
-                fields: [
-                  { label: 'Label', name: 'label', widget: 'string' },
-                  { label: 'Link', name: 'link', widget: 'string' }
-                ]
-              }
-            ]
-          }
-        ]
-      }
-    });
+                  }]
+                },
+                {
+                  name: 'hero',
+                  label: 'Hero Section',
+                  file: 'src/content/data/hero.json',
+                  fields: [
+                    { label: 'Title Line 1', name: 'titleLine1', widget: 'string' },
+                    { label: 'Title Line 2', name: 'titleLine2', widget: 'string' },
+                    { label: 'Subtitle', name: 'subtitle', widget: 'text' },
+                    { label: 'CTA Text', name: 'ctaText', widget: 'string' },
+                    { label: 'CTA Link', name: 'ctaLink', widget: 'string' },
+                    { label: 'Background Image', name: 'backgroundImage', widget: 'image' }
+                  ]
+                },
+                {
+                  name: 'about',
+                  label: 'About Section',
+                  file: 'src/content/data/about.json',
+                  fields: [
+                    { label: 'Heading', name: 'heading', widget: 'string' },
+                    { label: 'Content', name: 'content', widget: 'markdown' },
+                    { label: 'Button Text', name: 'buttonText', widget: 'string' },
+                    { label: 'Button Link', name: 'buttonLink', widget: 'string' }
+                  ]
+                },
+                {
+                  name: 'features',
+                  label: 'Features Section',
+                  file: 'src/content/data/features.json',
+                  fields: [
+                    { label: 'Heading', name: 'heading', widget: 'string' },
+                    { label: 'Features', name: 'items', widget: 'list', fields: [
+                      { label: 'Icon Type', name: 'iconType', widget: 'select', options: ['dollar', 'checkmark', 'lock', 'chat', 'support'] },
+                      { label: 'Title', name: 'title', widget: 'string' },
+                      { label: 'Description', name: 'description', widget: 'text' }
+                    ]}
+                  ]
+                },
+                {
+                  name: 'destinations',
+                  label: 'Destinations',
+                  file: 'src/content/data/destinations.json',
+                  fields: [{
+                    label: 'Destination Cards',
+                    name: 'items',
+                    widget: 'list',
+                    fields: [
+                      { label: 'Title', name: 'title', widget: 'string' },
+                      { label: 'Image', name: 'image', widget: 'image' },
+                      { label: 'Description', name: 'description', widget: 'text' },
+                      { label: 'Button Text', name: 'buttonText', widget: 'string' },
+                      { label: 'Button Link', name: 'buttonLink', widget: 'string' }
+                    ]
+                  }]
+                },
+                {
+                  name: 'footer',
+                  label: 'Footer',
+                  file: 'src/content/data/footer.json',
+                  editor: { preview: false },
+                  fields: [
+                    { label: 'Explore Links', name: 'exploreLinks', widget: 'list', fields: [
+                      { label: 'Label', name: 'label', widget: 'string' },
+                      { label: 'Link', name: 'link', widget: 'string' }
+                    ]},
+                    { label: 'Resources Links', name: 'resourcesLinks', widget: 'list', fields: [
+                      { label: 'Label', name: 'label', widget: 'string' },
+                      { label: 'Link', name: 'link', widget: 'string' }
+                    ]},
+                    { label: 'Company Links', name: 'companyLinks', widget: 'list', fields: [
+                      { label: 'Label', name: 'label', widget: 'string' },
+                      { label: 'Link', name: 'link', widget: 'string' }
+                    ]}
+                  ]
+                }
+              ]
+            }
+          });
+        }
+      }, 100);
+    }
   </script>
+  <script is:inline src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js" onload="initCMS()"></script>
 </body>
 </html>
