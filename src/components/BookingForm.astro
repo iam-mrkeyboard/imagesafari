@@ -1,0 +1,96 @@
+<section class="section booking-section" id="booking">
+  <div class="container">
+    <h2 class="section-title">Begin your adventure – book your Tanzania safari</h2>
+    <form class="booking-form">
+      <div class="booking-fields">
+        <div class="booking-field">
+          <label>Number of People*</label>
+          <select required>
+            <option value="">Select</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8+</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label>Number of Days</label>
+          <select>
+            <option value="">Select</option>
+            <option value="2">2 Days</option>
+            <option value="3">3 Days</option>
+            <option value="4">4 Days</option>
+            <option value="5">5 Days</option>
+            <option value="6">6 Days</option>
+            <option value="7">7 Days</option>
+            <option value="8">8+ Days</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label>Travel Date*</label>
+          <input type="date" required />
+        </div>
+      </div>
+      <button type="submit" class="btn">Next</button>
+    </form>
+  </div>
+</section>
+
+<style>
+  .booking-section {
+    background-color: var(--color-white);
+  }
+
+  .booking-form {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .booking-fields {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .booking-field {
+    flex: 1;
+    text-align: left;
+  }
+
+  .booking-field label {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--color-dark-green);
+    margin-bottom: 8px;
+    font-family: var(--font-ui);
+  }
+
+  .booking-field select,
+  .booking-field input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1px solid #ddd;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+    background-color: var(--color-white);
+  }
+
+  .booking-field select:focus,
+  .booking-field input:focus {
+    border-color: var(--color-primary);
+  }
+
+  @media (max-width: 768px) {
+    .booking-fields {
+      flex-direction: column;
+    }
+  }
+</style>
