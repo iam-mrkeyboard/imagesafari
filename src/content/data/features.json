@@ -25,6 +25,11 @@
       "iconType": "chat",
       "title": "24/7 Personal Support",
       "description": "From your first email to the final day of your trip, our team is here — responsive, reachable, and ready to help. We're not just planning a trip; we're your partner on the ground."
+    },
+    {
+      "iconType": "support",
+      "title": "Authentic Cultural Experiences",
+      "description": "Immerse yourself in Tanzania's rich heritage with visits to Maasai villages, spice farms in Zanzibar, and local community projects that offer genuine cultural exchange."
     }
   ]
 }
