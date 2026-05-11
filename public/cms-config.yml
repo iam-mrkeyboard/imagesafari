@@ -1,11 +1,15 @@
 backend:
-  name: git-gateway
+  name: github
   branch: main
-
-local_backend: true
+  repo: iam-mrkeyboard/imagesafari
+  base_url: https://imagesafari.ibrahimmwanga07.workers.dev
+  auth_endpoint: api/auth
 
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
+site_url: https://imagesafari.ibrahimmwanga07.workers.dev
+logo_url: https://imagesafari.ibrahimmwanga07.workers.dev/images/logo.png
+search: false
 
 collections:
   - name: "site_config"

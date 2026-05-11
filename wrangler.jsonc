@@ -1,0 +1,5 @@
+{
+  "name": "imagesafari",
+  "compatibility_date": "2025-05-11",
+  "compatibility_flags": ["nodejs_compat"]
+}
