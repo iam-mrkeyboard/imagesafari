@@ -2,35 +2,21 @@ import type { APIRoute } from 'astro';
 
 export const prerender = false;
 
-function getEnv(locals: any) {
-  const sources: Record<string, any> = {
-    'locals.runtime.env': (locals as any)?.runtime?.env,
-    'process.env': process?.env,
-    'import.meta.env': import.meta?.env,
-  };
-  const all: Record<string, string> = {};
-  const found: string[] = [];
-  for (const [src, obj] of Object.entries(sources)) {
-    if (obj && typeof obj.GITHUB_CLIENT_ID === 'string' && obj.GITHUB_CLIENT_ID) {
-      all.GITHUB_CLIENT_ID = obj.GITHUB_CLIENT_ID;
-      all.GITHUB_CLIENT_SECRET = obj.GITHUB_CLIENT_SECRET ?? '';
-      found.push(src);
-    }
-  }
-  return { ...all, _sources: found };
-}
-
-export const GET: APIRoute = async ({ url, locals }) => {
+export const GET: APIRoute = async ({ url }) => {
   try {
-    const { _sources, GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET } = getEnv(locals);
+    const mod = await import('cloudflare:workers');
+    const cfEnv: Record<string, string> = (mod as any).env ?? {};
+    const GITHUB_CLIENT_ID = cfEnv.GITHUB_CLIENT_ID || process.env.GITHUB_CLIENT_ID || '';
+    const GITHUB_CLIENT_SECRET = cfEnv.GITHUB_CLIENT_SECRET || process.env.GITHUB_CLIENT_SECRET || '';
 
     if (!GITHUB_CLIENT_ID) {
+      const keys = Object.keys(cfEnv).join(', ');
       return new Response(
         `<!doctype html><html><body>
           <h2>OAuth Configuration Error</h2>
           <p>GITHUB_CLIENT_ID is not set.</p>
-          <p>Sources tried: ${_sources.join(', ') || 'none'}</p>
-          <p>Please set <code>GITHUB_CLIENT_ID</code> and <code>GITHUB_CLIENT_SECRET</code>
+          <p>Found env keys: ${keys || '(none)'}</p>
+          <p>Set <code>GITHUB_CLIENT_ID</code> and <code>GITHUB_CLIENT_SECRET</code>
           in Cloudflare dashboard (Workers → imagesafari → Settings → Variables).</p>
         </body></html>`,
         { status: 500, headers: { 'Content-Type': 'text/html;charset=utf-8' } }
